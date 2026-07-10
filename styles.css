@@ -1,0 +1,250 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Tahoma', sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.header-text h1 {
+    font-size: 26px;
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+.header-text p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+nav {
+    background-color: #0f172a;
+}
+
+nav ul {
+    max-width: 1100px;
+    margin: 0 auto;
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding-right: 25px;
+}
+
+#home {
+    background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.welcome-banner h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.welcome-banner p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.filter-buttons {
+    margin-top: 30px;
+}
+
+.filter-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #f59e0b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: #d97706;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.container h2 {
+    color: #0f172a;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #0284c7;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+.about-card, .contact-info {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.about-card p {
+    text-align: justify;
+    font-size: 14px;
+    color: #475569;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact-item {
+    background-color: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    border-right: 4px solid #0284c7;
+}
+
+.contact-item strong {
+    display: block;
+    font-size: 14px;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 3px;
+}
+
+.cards-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.faculty-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    scroll-margin-top: 100px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faculty-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    border-color: #cbd5e1;
+}
+
+.faculty-card:target {
+    border: 2px solid #f59e0b;
+    background-color: #fffdf5;
+    transform: scale(1.03);
+}
+
+.faculty-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+.faculty-card p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.subjects-list {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.subjects-list span {
+    background-color: #f1f5f9;
+    padding: 6px 12px;
+    font-size: 12px;
+    color: #1e293b;
+    border-radius: 6px;
+    border-right: 3px solid #64748b;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 14px;
+    border-top: 3px solid #f59e0b;
+}
+
+@media (max-width: 950px) {
+    .cards-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    nav ul {
+        flex-direction: column;
+    }
+    nav ul li a {
+        padding: 12px 20px;
+    }
+    nav ul li a:hover {
+        padding-right: 30px;
+    }
+    .filter-btn {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+        max-width: 250px;
+    }
+}
